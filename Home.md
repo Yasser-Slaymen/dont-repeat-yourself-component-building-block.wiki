@@ -1,2 +1,3 @@
 Welcome to the dont-repeat-yourself-component-building-block wiki!
 * ### [🔅Analyse](https://github.com/Yasser-Slaymen/dont-repeat-yourself-component-building-block/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-Analyseren)
+* ### [🎨 Ontwerp](https://github.com/Yasser-Slaymen/dont-repeat-yourself-component-building-block/wiki/%F0%9F%8E%A8-Ontwerp)
