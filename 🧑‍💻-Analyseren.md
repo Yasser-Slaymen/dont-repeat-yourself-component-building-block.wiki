@@ -7,6 +7,7 @@ Nadat ik wat ideeen heb opgedaan ben ik begonnen met Morphological chart.
 
 ## Morphological chart
 Om een aantal designs te gaan genereren, heb ik gebruik gemaakt van een morphological chart. Hieronder is te zien wat voor variaties ik kan gaan bouwen voor een navbar,logo, footer component.
+![positie](https://github.com/Yasser-Slaymen/dont-repeat-yourself-component-building-block/blob/main/wiki/WhatsApp%20Image%202022-12-18%20at%2010.33.38%20PM.jpeg)
 
 
 
