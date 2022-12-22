@@ -23,8 +23,5 @@ Tijdens de bouwfase, heb ik ervoor gekozen om dit component uit te bouwen in Sve
   <h1>Studiejaar 2022-2023</h1>
   
 </nav>
-
-
-
 ```
 
